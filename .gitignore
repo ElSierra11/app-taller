@@ -1,0 +1,42 @@
+# ── Python / Django ──────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+venv/
+env/
+.env
+*.env
+!.env.example
+db.sqlite3
+staticfiles/
+media/
+*.log
+
+# ── Node / React ──────────────────────────────────────────────────────────────
+node_modules/
+dist/
+.cache/
+.parcel-cache/
+.env.local
+.env.production
+.env.development
+!.env.example
+
+# ── IDEs / editores ───────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── Misc ──────────────────────────────────────────────────────────────────────
+*.bak
+*.tmp
